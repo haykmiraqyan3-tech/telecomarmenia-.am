@@ -1,0 +1,141 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.divforheader {
+    background-color: rgb(0, 0, 107);
+    width: 100%;
+    height: 40px;
+}
+
+.divforheader {
+    display: flex;
+    gap: 250px;
+    justify-content: center;
+    align-items: center;
+}
+
+.divforheader a {
+    color: white;
+    text-decoration: none;
+}
+
+.divskzbi3link {
+    display: flex;
+    gap: 30px;
+}
+
+.haypteg {
+    color: red;
+}
+
+.divverjinmas {
+    display: flex;
+    gap: 30px;
+}
+
+.ruspteg,
+.englandpteg {
+    color: white;
+    transition: 0.5s;
+}
+
+.ruspteg,
+.englandpteg:hover {
+    color: red;
+}
+
+.zutuxixgic {
+    color: white;
+}
+
+.andznakangrasenyak {
+    color: white;
+}
+
+.divforsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.divforsection a {
+    text-decoration: none;
+    color: black;
+}
+
+.divglxavorvcharumnerp {
+    display: flex;
+    gap: 30px;
+}
+
+.pforall {
+    color: gray;
+}
+
+.inputhamar {
+    padding: 15px;
+    width: 200px;
+    border-radius: 30px;
+    border: 1px solid;
+    border-color: lightgray;
+    background-color: lightgray;
+}
+
+.divhamarinput,
+.divgumarinput {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btnvcharel {
+    padding: 15px;
+    width: 200px;
+    border-radius: 30px;
+    border: 1px solid;
+    border-color: lightgray;
+    background-color: lightgray;
+}
+
+.maindiv {
+    display: flex;
+    flex-direction: column;
+    padding-left: 120px;
+    gap: 30px;
+}
+
+.divfooteriverev {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: rgb(0, 0, 107);
+    width: 100%;
+    height: 600px;
+}
+
+.divskzbi1gic,
+.divskzbi2gic,
+.divskzbi3gic {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.divfooterinerqev{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 42);
+    width: 100%;
+    height: 40px;
+}
+
+.verjinp{
+    color: white;
+}
