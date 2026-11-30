@@ -1,0 +1,348 @@
+
+:root {
+  --tv-bg: #f6f8fb;
+  --tv-surface: #ffffff;
+  --tv-surface-alt: #eef2f8;
+  --tv-text: #141923;
+  --tv-muted: #556070;
+  --tv-primary: #0057ff;
+  --tv-primary-dark: #003ec2;
+  --tv-accent: #ff5a1f;
+  --tv-border: #dce3ee;
+  --tv-radius: 14px;
+  --tv-shadow: 0 8px 24px rgba(20, 25, 35, 0.06);
+}
+
+.teamtv-page {
+  font-family: "Noto Sans Armenian", system-ui, -apple-system, sans-serif;
+  color: var(--tv-text);
+  background-color: var(--tv-bg);
+  line-height: 1.55;
+}
+
+.teamtv-hero {
+  background: linear-gradient(135deg, #0d1b3e 0%, #0047d4 65%, #0077ff 100%);
+  color: #ffffff;
+  padding: 56px 24px;
+}
+
+.teamtv-hero__content {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.teamtv-eyebrow {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.teamtv-hero__title {
+  margin: 0 0 12px;
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+  line-height: 1.2;
+}
+
+.teamtv-hero__subtitle {
+  max-width: 680px;
+  margin: 0 0 28px;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.teamtv-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.teamtv-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--tv-radius);
+  padding: 14px 16px;
+  font-size: 0.95rem;
+}
+
+.teamtv-step__num {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--tv-accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.teamtv-section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 44px 24px;
+}
+
+.teamtv-section--alt {
+  background: var(--tv-surface-alt);
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.teamtv-section--alt > * {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.teamtv-section__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.teamtv-section__title {
+  margin: 0 0 20px;
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+}
+
+.teamtv-section__header .teamtv-section__title {
+  margin-bottom: 0;
+}
+
+.teamtv-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.teamtv-grid--3 {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.teamtv-card {
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-border);
+  border-radius: var(--tv-radius);
+  padding: 22px;
+  box-shadow: var(--tv-shadow);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.teamtv-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--tv-primary);
+}
+
+.teamtv-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--tv-primary);
+  background: rgba(0, 87, 255, 0.1);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.teamtv-card__meta {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--tv-accent);
+  margin-bottom: 6px;
+}
+
+.teamtv-card__title {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.teamtv-card__text {
+  margin: 0;
+  color: var(--tv-muted);
+  font-size: 0.95rem;
+}
+
+.teamtv-tabs {
+  display: inline-flex;
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-border);
+  border-radius: 10px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.teamtv-tab {
+  border: none;
+  background: transparent;
+  color: var(--tv-muted);
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.teamtv-tab.is-active {
+  background: var(--tv-primary);
+  color: #ffffff;
+}
+
+.teamtv-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.teamtv-chip {
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: 700;
+  box-shadow: var(--tv-shadow);
+}
+
+.teamtv-chip small {
+  font-weight: 500;
+  color: var(--tv-muted);
+}
+
+.teamtv-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.teamtv-checklist__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-weight: 500;
+}
+
+.teamtv-check {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(0, 87, 255, 0.12);
+  color: var(--tv-primary);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.teamtv-speed-box {
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-border);
+  border-radius: var(--tv-radius);
+  padding: 28px;
+  box-shadow: var(--tv-shadow);
+}
+
+.teamtv-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.teamtv-input {
+  flex: 1 1 280px;
+  padding: 12px 14px;
+  border: 1px solid var(--tv-border);
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.teamtv-input:focus {
+  outline: 2px solid var(--tv-primary);
+  outline-offset: 1px;
+}
+
+.teamtv-btn {
+  background: var(--tv-primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.teamtv-btn:hover {
+  background: var(--tv-primary-dark);
+}
+
+.teamtv-feedback {
+  margin: 12px 0 0;
+  color: var(--tv-primary-dark);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.teamtv-faq {
+  display: grid;
+  gap: 12px;
+}
+
+.teamtv-faq__item {
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.teamtv-faq__trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--tv-text);
+  cursor: pointer;
+}
+
+.teamtv-faq__icon {
+  font-size: 1.3rem;
+  color: var(--tv-primary);
+  font-weight: 700;
+}
+
+.teamtv-faq__body {
+  margin: 0;
+  padding: 0 20px 18px;
+  color: var(--tv-muted);
+  font-size: 0.95rem;
+}
